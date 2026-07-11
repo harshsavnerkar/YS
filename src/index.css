@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+@theme {
+  --color-kesari: #FF9933;
+  --color-marigold: #FF5E00;
+  --color-gold: #FFD700;
+  --color-sandalwood-light: #FFFDF6;
+  --color-sandalwood-dark: #FFF8EC;
+  --color-marathi-green: #138808;
+  
+  --font-yatra: 'Yatra One', cursive;
+  --font-rozha: 'Rozha One', serif;
+  --font-poppins: 'Poppins', sans-serif;
+  
+  --animate-float: float 6s ease-in-out infinite;
+  --animate-pulse-glow: pulse-glow 2s infinite;
+  --animate-fade-in-up: fade-in-up 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  --animate-spin-slow: spin 45s linear infinite;
+  --animate-sunray: sunray 15s ease-in-out infinite alternate;
+  
+  @keyframes float {
+    0%, 100% { transform: translateY(0px) rotate(0deg); }
+    50% { transform: translateY(-10px) rotate(2deg); }
+  }
+  @keyframes pulse-glow {
+    0%, 100% { box-shadow: 0 0 5px rgba(255, 94, 0, 0.3), 0 0 10px rgba(255, 215, 0, 0.2); }
+    50% { box-shadow: 0 0 25px rgba(255, 94, 0, 0.7), 0 0 35px rgba(255, 215, 0, 0.4); }
+  }
+  @keyframes fade-in-up {
+    from {
+      opacity: 0;
+      transform: translateY(24px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  @keyframes sunray {
+    0% { transform: rotate(0deg) scale(1); opacity: 0.1; }
+    50% { transform: rotate(8deg) scale(1.08); opacity: 0.2; }
+    100% { transform: rotate(-8deg) scale(0.95); opacity: 0.1; }
+  }
+}
+
+@layer base {
+  body {
+    @apply m-0 p-0 font-poppins antialiased text-gray-800 bg-sandalwood-light overflow-x-hidden min-h-screen selection:bg-kesari selection:text-white;
+  }
+  
+  /* Modern custom scrollbar */
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #FFF8EC;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #FF9933;
+    border-radius: 4px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #FF5E00;
+  }
+}
+
+/* Glassmorphism utility card base */
+.glass-card {
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 153, 51, 0.15);
+  box-shadow: 0 8px 32px 0 rgba(255, 94, 0, 0.05);
+}
+
+.text-gradient-kesari {
+  background: linear-gradient(135deg, #FF9933 0%, #FF5E00 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.text-gradient-gold {
+  background: linear-gradient(135deg, #FF5E00 0%, #FFD700 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
