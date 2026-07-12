@@ -115,10 +115,10 @@ export default function Background() {
       <div className="absolute bottom-0 left-0 w-96 h-96 opacity-10 bg-radial-gradient from-marathi-green via-transparent to-transparent pointer-events-none blur-3xl" />
 
       {/* 6. Elegant sharp Vector Temple Silhouettes at the Bottom */}
-      <div className="absolute bottom-0 left-0 w-full z-1 pointer-events-none overflow-hidden select-none">
+      <div className="absolute bottom-0 left-0 w-full z-1 pointer-events-none overflow-hidden select-none h-[90px] sm:h-[140px] md:h-auto">
         <svg 
           viewBox="0 0 1440 220" 
-          className="w-full h-auto min-w-[1024px] translate-y-[2px]" 
+          className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[220%] sm:w-[150%] md:w-full h-auto translate-y-[4px]" 
           fill="none" 
           xmlns="http://www.w3.org/2000/svg"
         >

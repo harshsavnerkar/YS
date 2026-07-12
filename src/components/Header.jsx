@@ -10,7 +10,7 @@ export default function Header() {
       </span>
 
       {/* Main Title */}
-      <h1 className="font-yatra text-4xl sm:text-5xl md:text-6.5xl leading-tight text-gradient-kesari drop-shadow-sm select-text">
+      <h1 className="font-yatra text-3xl sm:text-5xl md:text-6.5xl leading-tight text-gradient-kesari drop-shadow-sm select-text">
         {CONFIG.event.title}
       </h1>
 
