@@ -75,6 +75,25 @@ export default function RegistrationCard() {
           </a>
         </div>
 
+        {/* WhatsApp Group Join Button */}
+        <div className="w-full mt-3">
+          <a
+            href={CONFIG.whatsappGroupUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="w-full py-3.5 px-6 rounded-2xl bg-[#25D366] hover:bg-[#20ba5a] text-white font-bold text-base flex items-center justify-center gap-2 border border-green-500/20 shadow-[0_8px_16px_-6px_rgba(37,211,102,0.3)] hover:shadow-[0_12px_20px_rgba(37,211,102,0.4)] transition-all duration-300 hover:-translate-y-0.5"
+          >
+            <svg 
+              className="w-5 h-5 fill-current shrink-0" 
+              viewBox="0 0 24 24" 
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path d="M12.004 0C5.378 0 .004 5.373.004 12c0 2.112.55 4.17 1.59 6.002L.004 24l6.14-1.61c1.776.969 3.774 1.48 5.86 1.48 6.626 0 12-5.373 12-12s-5.374-12-12-12zm6.07 17.05c-.25.7-1.44 1.28-2.01 1.34-.5.05-1.13.08-3.11-.74-2.53-1.04-4.14-3.6-4.27-3.77-.13-.17-1.11-1.48-1.11-2.83 0-1.35.7-2.01.95-2.28.25-.26.54-.33.72-.33h.52c.16 0 .37-.06.57.42.21.5.72 1.76.78 1.88.06.12.1.26.02.43-.08.17-.18.28-.3.43-.12.14-.26.32-.37.43-.12.13-.25.27-.11.51.14.24.62 1.02 1.33 1.65.91.81 1.68 1.06 1.92 1.18.24.12.38.1.52-.06.14-.17.61-.71.77-.95.16-.24.33-.2.55-.12.22.08 1.41.67 1.65.79.24.12.4.18.46.28.06.1.06.58-.19 1.28z"/>
+            </svg>
+            WhatsApp ग्रुपमध्ये सामील व्हा
+          </a>
+        </div>
+
         {/* Helper Note */}
         <p className="text-center text-[11px] sm:text-xs text-gray-500 mt-4 leading-normal font-poppins">
           * नोंदणी पूर्णपणे मोफत असून ती गुगल फॉर्मद्वारे (Google Form) केली जाईल.
